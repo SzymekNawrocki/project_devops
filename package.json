@@ -1,0 +1,17 @@
+{
+  "name": "project_devops",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "run": "node index.ts",
+    "test": "node test.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SzymekNawrocki/project_devops.git"
+  },
+  "keywords": [],
+  "author": "Szymon:",
+  "license": "ISC",
+  "description": ""
+}
